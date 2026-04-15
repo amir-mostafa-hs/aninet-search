@@ -1,0 +1,138 @@
+# use to search something with Bertina Search
+# for use this endpoint, we have to send "q" as query sting to define what we want to search
+GET http://localhost:3001/search
+?q=hello
+
+###
+# we also define search result page
+GET http://localhost:3001/search
+?q=hello
+&page=2
+
+###
+# base on search result, we can send data to this endpoint to receive ai answer base on search
+POST http://localhost:3001/ai-answer
+content-type: application/json
+
+{
+  "query": "ایران",
+  "searchResults": {
+    "query": "ایران",
+    "results": [
+      {
+        "title": "ایران - ویکی\u200cپدیا، دانشنامهٔ آزاد",
+        "url": "https://fa.wikipedia.org/wiki/%D8%A7%DB%8C%D8%B1%D8%A7%D9%86",
+        "displayUrl": "fa.wikipedia.org/wiki/ایران",
+        "snippet": "ایران با نام رسمیِ جمهوری اسلامی ایران، کشوری در غرب آسیا است. این کشور از غرب با ترکیه و عراق، از شمال غربی با ارمنستان و جمهوری آذربایجان، از شمال با دریای ...",
+        "position": 1,
+        "date": null,
+        "domain": "fa.wikipedia.org",
+        "attributes": null,
+        "rating": null
+      },
+      {
+        "title": "برای آزادی و امنیت ایران ایستاده\u200cایم - YouTube",
+        "url": "https://www.youtube.com/watch?v=Qwni25iGmx8",
+        "displayUrl": "www.youtube.com/watch",
+        "snippet": "ما قوم و خویش هم هستیم و خانواده ما، خانواده بزرگ ایران است. ما متعهدیم در یک ایران یکپارچه و دموکراتیک، در سایه حاکمیت قانون و پرچم ...",
+        "position": 2,
+        "date": "Feb 27, 2026",
+        "domain": "www.youtube.com",
+        "attributes": null,
+        "rating": null
+      },
+      {
+        "title": "Iran - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Iran",
+        "displayUrl": "en.wikipedia.org/wiki/Iran",
+        "snippet": "Iran, officially the Islamic Republic of Iran, and also known as Persia, is a country in West Asia. It borders Iraq to the west, Turkey, Azerbaijan, ...",
+        "position": 3,
+        "date": "8 hours ago",
+        "domain": "en.wikipedia.org",
+        "attributes": null,
+        "rating": null
+      },
+      {
+        "title": "Iran.ir",
+        "url": "http://iran.ir/?srsltid=AfmBOopyl26SV8hsbAQxcdSmrkousWRXrUmgNoODG5ZhskpEZjioHk4w",
+        "displayUrl": "iran.ir",
+        "snippet": "",
+        "position": 4,
+        "date": null,
+        "domain": "iran.ir",
+        "attributes": null,
+        "rating": null
+      },
+      {
+        "title": "روزنامه ایران",
+        "url": "https://irannewspaper.ir/",
+        "displayUrl": "irannewspaper.ir",
+        "snippet": "",
+        "position": 5,
+        "date": null,
+        "domain": "irannewspaper.ir",
+        "attributes": null,
+        "rating": null
+      },
+      {
+        "title": "درباره ایران - netherlands.mfa.gov.ir",
+        "url": "https://netherlands.mfa.gov.ir/portal/generalcategoryservices/11588",
+        "displayUrl": "netherlands.mfa.gov.ir/portal/generalcategoryservices/11588",
+        "snippet": "پایتخت: تهران · مساحت: 1,648,195 کیلومتر مربع (شانزدهمین کشور بزرگ جهان) · جمعیت: 83 میلیون نفر · حکومت: جمهوری اسلامی · زبان رسمی: ...",
+        "position": 6,
+        "date": "نام رسمی: جمهوری اسلامی ایران",
+        "domain": "netherlands.mfa.gov.ir",
+        "attributes": null,
+        "rating": null
+      },
+      {
+        "title": "Ministry of Foreign Affairs of the Islamic Republic of Iran",
+        "url": "https://en.mfa.ir/",
+        "displayUrl": "en.mfa.ir",
+        "snippet": "Diplomatic missions, Travel to Iran, Individuals and entities in the sanctions list of IR, Embassies and consulates, Representation in international ...",
+        "position": 7,
+        "date": null,
+        "domain": "en.mfa.ir",
+        "attributes": null,
+        "rating": null
+      },
+      {
+        "title": "ایران اینترنشنال: صفحه اصلی",
+        "url": "https://www.iranintl.com/",
+        "displayUrl": "www.iranintl.com",
+        "snippet": "ایران اینترنشنال تازه ترین خبرهای سیاسی، اقتصادی، اجتماعی، ورزشی، فرهنگی و هنری از ایران و جهان را در تلویزیون و وبسایت خود پوشش می\u200cدهد.",
+        "position": 8,
+        "date": null,
+        "domain": "www.iranintl.com",
+        "attributes": null,
+        "rating": null
+      },
+      {
+        "title": "در مورد ایران در ویکی تابناک بیشتر بخوانید",
+        "url": "https://www.tabnak.ir/fa/tags/157/1/%D8%A7%DB%8C%D8%B1%D8%A7%D9%86",
+        "displayUrl": "www.tabnak.ir/fa/tags/157/1/ایران",
+        "snippet": "ایران که در منطقه جنوب غرب آسیا واقع است، از جنوب به دریای عمان و خلیج فارس، از غرب به عراق و ترکیه، از شمال به ارمنستان، آذربایجان، دریای خزر و ترکمنستان و ...",
+        "position": 9,
+        "date": null,
+        "domain": "www.tabnak.ir",
+        "attributes": null,
+        "rating": null
+      }
+    ],
+    "totalResults": 90,
+    "currentPage": 1,
+    "hasMore": false,
+    "relatedSearches": [
+      "ایران قاجار",
+      "ایران نقشه",
+      "ایران زمان شاه",
+      "ایران در شاهنامه",
+      "نقشه ایران باستان",
+      "بی دین ترین شهر ایران",
+      "بزرگترین نقشه ایران"
+    ],
+    "timeTaken": null,
+    "showingResultsFor": null,
+    "cacheStatus": "HIT"
+  }
+}
