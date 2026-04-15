@@ -5,7 +5,7 @@ import * as cheerio from "cheerio";
 import decodeLink from "./utils/decodeLink.js";
 
 const app = express();
-app.use(cors());
+app.use(cors(), express.json(), express.urlencoded());
 
 app.get("/search", async (req, res) => {
   const q = req.query.q;
@@ -25,6 +25,8 @@ app.get("/search", async (req, res) => {
 
     // extract search result
     const results = [];
+    const resultsForAI = [];
+    let position = 1;
 
     $("article").each((i, el) => {
       const title = $(el).find("h3 a").text().trim();
@@ -33,6 +35,20 @@ app.get("/search", async (req, res) => {
       const site = $(el).find("cite").text().trim();
 
       const link = decodeLink(rawLink);
+
+      const domain = new URL(link);
+
+      resultsForAI.push({
+        title,
+        url: link,
+        snippet: description,
+        displayUrl: site,
+        position: position++,
+        date: null,
+        attributes: null,
+        rating: null,
+        domain: domain.hostname,
+      });
 
       results.push({
         title,
@@ -62,6 +78,7 @@ app.get("/search", async (req, res) => {
 
     res.json({
       results,
+      resultsForAI,
       pagination: {
         currentPage,
         totalPages,
@@ -70,6 +87,29 @@ app.get("/search", async (req, res) => {
       },
     });
   } catch (err) {
+    console.error(err);
+    res.status(500).json({ error: "Failed to fetch search results" });
+  }
+});
+
+app.post("/ai-answer", async (req, res) => {
+  const body = req.body;
+
+  if (!body) {
+    return res.status(400).json({ error: "Body is required" });
+  }
+
+  try {
+    const url = `https://search.bertina.ir/api/ai-answer`;
+
+    const response = await axios.post(url, body, {
+      headers: { "Content-Type": "application/json" },
+    });
+
+    const data = response.data;
+
+    res.json(data);
+  } catch (error) {
     console.error(err);
     res.status(500).json({ error: "Failed to fetch search results" });
   }
