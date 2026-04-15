@@ -1,0 +1,8 @@
+﻿{
+  "Wss": "wss://stream.runflare.com/exec/47162/?token=eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzc2OTMwMzQ5LCJpYXQiOjE3NzYwNjYzNDksImp0aSI6ImQxMDI4ZGE3ODA4OTQwNmM4NzU5MzI5NWIyMTVhOWJjIiwidXNlcl9pZCI6IjEzNDcxIn0.JIume3649hfNLEWn_tkXsKwOQJQGMNmtQBDY6iGdEAQFR1335wyqXQCYLNJFhWoqIP6ZuTqnIXhB1u9lLsQ2_wA-FRgCvK__N0IYfyZwEvBQi5-avGcibX0FMugK31JeExuJJjejw9gbJ4tASjGh6zT2RY9p3cLUYZd5K95BhAr-JhPwnABFKxCBk1lR3uBzM7odzjpc7qJWW2xlpY_HjS0VwzsEAoD-7h7VRke8wJ_SgPZ-13gGCfAZsV7XISgYISkqLVpZKqKuZtCgl2rjTcTJTpkNeEj6qgjbWuPuXHdkJFqFxFY7eaBcvBWfevjnQXRzxS4nk9CtYpHbeaRnFA&cols=165&pod=search-nxk-deploy-7cdbcff47b-8222w",
+  "RunCommandSimilator": false,
+  "LocalDebugMode": false,
+  "BindIPEndPoint": "127.0.0.1:5128",
+  "EsuCommand": "dotnet /app/MyService.dll",
+  "LocalEsuPath": ""
+}
