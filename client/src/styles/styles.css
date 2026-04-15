@@ -126,6 +126,9 @@
 
   html {
     direction: rtl;
+    [dir="rtl"] {
+      text-align: right;
+    }
   }
 
   body {
