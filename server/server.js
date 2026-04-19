@@ -1,4 +1,4 @@
-import express from "express";
+import express, { response } from "express";
 import axios from "axios";
 import cors from "cors";
 import * as cheerio from "cheerio";
@@ -7,6 +7,7 @@ import decodeLink from "./utils/decodeLink.js";
 const app = express();
 app.use(cors(), express.json(), express.urlencoded());
 
+// search endpoint
 app.get("/search", async (req, res) => {
   const q = req.query.q;
   const page = req.query.page || 1;
@@ -92,6 +93,7 @@ app.get("/search", async (req, res) => {
   }
 });
 
+// AI endpoint
 app.post("/ai-answer", async (req, res) => {
   const body = req.body;
 
@@ -115,6 +117,19 @@ app.post("/ai-answer", async (req, res) => {
   }
 });
 
+// main endpoint
+app.get("/", (req, res) => {
+  res.send("<h1>Hello World</h1>");
+});
+
+// not found endpoint
+app.use((req, res) => {
+  res.status(404).json({
+    success: false,
+    message: "Route not found",
+  });
+});
+
 app.listen(3001, () => {
-  console.log("Server running on port 3001");
+  console.log("Server running on port http://localhost:3001");
 });
