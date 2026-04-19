@@ -1,8 +1,8 @@
 ﻿{
-  "Wss": "wss://stream.runflare.com/exec/47162/?token=eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzc2OTMwMzQ5LCJpYXQiOjE3NzYwNjYzNDksImp0aSI6ImQxMDI4ZGE3ODA4OTQwNmM4NzU5MzI5NWIyMTVhOWJjIiwidXNlcl9pZCI6IjEzNDcxIn0.JIume3649hfNLEWn_tkXsKwOQJQGMNmtQBDY6iGdEAQFR1335wyqXQCYLNJFhWoqIP6ZuTqnIXhB1u9lLsQ2_wA-FRgCvK__N0IYfyZwEvBQi5-avGcibX0FMugK31JeExuJJjejw9gbJ4tASjGh6zT2RY9p3cLUYZd5K95BhAr-JhPwnABFKxCBk1lR3uBzM7odzjpc7qJWW2xlpY_HjS0VwzsEAoD-7h7VRke8wJ_SgPZ-13gGCfAZsV7XISgYISkqLVpZKqKuZtCgl2rjTcTJTpkNeEj6qgjbWuPuXHdkJFqFxFY7eaBcvBWfevjnQXRzxS4nk9CtYpHbeaRnFA&cols=165&pod=search-nxk-deploy-7cdbcff47b-8222w",
+  "Wss": "wss://stream.runflare.com/exec/48180/?token=eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzc3MjMyNTc3LCJpYXQiOjE3NzYzNjg1NzcsImp0aSI6Ijg1MTYwMzE3ODI4ZDRlZjE4ZTYwZTBhMzFhNjYwY2Q3IiwidXNlcl9pZCI6IjEzNDcxIn0.YuCADx8bIQNxwFaDWhN7cyvA_gvrfyKuS3zZXw1YrrcxlaxAwx0B2dM6akOX4vs-Hyz6G73_dw4KQS3-p2RictXmYSDdr2-AC7-dmRPo6zyNOWcKmsHkTuf_Vjv9djNtidlW_ElkkN2lJ00T5pPVsKHLsL2zWLhaHDv8i-wudsrT9OvHeOoF1o5cuBXQeJZ2KaGN25XxLgYyg2tW-bs0dWAmc71Gpsbm4jXy1PZKkwSD3jSTQTjsHwtgQJpD9HVMbgR9zVg4zHwTGMsYFx9KP3CnYelk0J8-UIIPz5GkPYjvU1UI6oWskR5P7IPIT1CGVfZlL57dscnGBfo_Toye8g&cols=172&pod=searchapp-gsl-deploy-cdf8c5687-t8pjz",
   "RunCommandSimilator": false,
   "LocalDebugMode": false,
-  "BindIPEndPoint": "127.0.0.1:5128",
+  "BindIPEndPoint": "0.0.0.0:5128",
   "EsuCommand": "dotnet /app/MyService.dll",
   "LocalEsuPath": ""
 }
